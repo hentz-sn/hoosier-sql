@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_cost,list_price,is_active,launch_date,updated_at
+1002,Eco Table Lamp,Decor,86.63,173.52,true,2025-08-16,2026-09-25 22:57:41
+1018,Classic Bin Set,Storage,70.84,160.69,true,2026-09-26,2026-09-26 16:03:28
+1042,Eco Hooks Pack,Storage,74.77,143.51,false,2026-09-17,2026-09-17 16:57:26
+1065,Classic Shelf Unit,Storage,26.36,41.57,false,2026-09-01,2026-09-01 13:02:55
+1071,Eco Bin Set,Storage,79.41,184.3,true,2026-09-26,2026-09-26 10:49:26
+1091,Modern Vase,Decor,82.45,165.61,false,2025-12-01,2026-09-26 14:42:04
+1096,Compact Table Lamp,Decor,33.27,86.85,true,2025-11-02,2026-09-22 07:55:46
+1100,Modern Sheet Set,Bedding,37.36,69.4,true,2025-05-17,2026-09-27 09:33:09
+1103,Compact Shelf Unit,Storage,12.91,34.07,true,2026-06-29,2026-09-01 06:41:22
+1118,Modern Candle Set,Decor,21.91,51.41,true,2026-09-06,2026-09-06 11:35:30

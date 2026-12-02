@@ -1,0 +1,10 @@
+CREATE SCHEMA IF NOT EXISTS raw;
+COMMENT ON SCHEMA raw IS 'Purpose: Exact copy of each file. Rule: Every column text. Append-only. Each row tagged with drop_id, source_file, loaded_at. Never cleaned.';
+CREATE SCHEMA IF NOT EXISTS staging;
+COMMENT ON SCHEMA staging IS 'Purpose: Typed and standardized view of raw. Rule: Casts, trims, state and status mapping, dedupe by latest updated_at. No business logic.';
+CREATE SCHEMA IF NOT EXISTS core;
+COMMENT ON SCHEMA core IS 'Purpose: Current-state tables the business trusts. Rule: Primary and foreign keys, CHECK constraints, history tables, a rejects table with a reason per row.';
+CREATE SCHEMA IF NOT EXISTS mart;
+COMMENT ON SCHEMA mart IS 'Purpose: Reporting views and tables. Rule: One view per dashboard tile or request. The dashboard queries only this schema.';
+CREATE SCHEMA IF NOT EXISTS audit;
+COMMENT ON SCHEMA audit IS 'Purpose: Load log and check results. Rule: One row per drop and file: rows in manifest, rows loaded, rows rejected, status, timestamps.';
